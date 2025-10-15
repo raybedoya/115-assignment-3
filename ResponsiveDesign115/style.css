@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Georgia, serif;
+
+}
+
+header {
+    background-color: #2b8ced;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav {
+    font-size: 14px;
+}
+
+.aside-main-container{
+   background-color: #ecf0f1;
+   flex-grow: 1;
+}
+
+aside {
+    display: none;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+main {
+    padding: 1rem;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 20px;
+}
+
+main p {
+    margin-bottom: 0.5rem;
+    font-size: 14px;
+}
+
+main img {
+    width: 80%;
+}
+
+footer {
+    background-color: #808080;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* media queries */
+/*TABLET*/
+
+@media(min-width: 768px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .aside-main-container{
+        display: flex;
+        flex-direction: row;
+    }
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        background-color: #63a7eb;
+        gap: 1rem;
+        min-width: 160px;
+        text-align: center;
+        font-size: 16px;
+        color: white
+    }
+
+    aside h3 {
+        margin-top: 2rem;
+    }
+}
+
+/*DESKTOP*/
+@media(min-width: 2000px){
+
+    header h1 {
+        font-size: 28px;
+
+    }
+
+    nav {
+        display: none;
+    }
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        background-color: #63a7eb;
+        gap: 1rem;
+        min-width: 160px;
+        text-align: center;
+        font-size: 16px;
+        color: white
+
+    }
+
+    main {
+
+        padding: 1rem;
+        text-align: center;
+    }
+
+    main img{
+        width: 80px;
+
+    }
+
+    footer {
+        background-color: #808080;
+        color: white;
+        font-size: 14px;
+        text-align: center;
+        padding: 1rem;
+    }
+
+}
+
